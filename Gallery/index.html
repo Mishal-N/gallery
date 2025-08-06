@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anime image Gallery</title>
+    <link rel="icon" href="img/logo.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="gallery-title">Anime img Gallery</h1>
+
+<div class="filter-buttons">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('spring')">Spring</button>
+    <button onclick="filterSelection('snow')">Snow</button>
+    <button onclick="filterSelection('leaf')">Autumn</button>
+</div>
+
+<div class="gallery" id="gallery">
+    <div class="gallery-item spring">
+        <img src="img/HD-wallpaper-yamauchi-sakura-kimi-no-suizou-wo-tabetai-sakura-blossom-petals-bloom-cherry-anime.jpg" alt="Spring" onclick="openLightbox(this)">
+        <img src="img/anime-original-futuristic-city-landscape-wallpaper-preview.jpg" alt="Spring" onclick="openLightbox(this)">
+        <img src="img/1145091.png" alt="Spring" onclick="openLightbox(this)">
+        <img src="img/63afabb5cb7643db5fa3ad435069e627.jpg" alt="Spring" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item snow">
+        <img src="img/IMG_4194.JPG" alt="Snow" onclick="openLightbox(this)">
+        <img src="img/city-winter-mobile-wallpaper.jpg" alt="Snow" onclick="openLightbox(this)">
+        <img src="img/thumb-1920-183000.jpg" alt="Snow" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item spring">
+        <img src="img/IMG_4187.JPG" alt="Spring" onclick="openLightbox(this)">
+        <img src="img/IMG_4192.JPG" alt="Spring" onclick="openLightbox(this)">
+        <img src="img/4k-spring-transparent-umbrella-sos7snzedx2uuopf.jpg" alt="Spring" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item leaf">
+        <img src="img/IMG_4192.JPG" alt="Autumn" onclick="openLightbox(this)">
+        <img src="img/fall-anime-5n541vyu3qkxehtq.jpg" alt="Autumn" onclick="openLightbox(this)">
+        <img src="img/1120583.jpg" alt="Autumn" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item leaf">
+        <img src="img/IMG_4193.JPG" alt="Leaf" onclick="openLightbox(this)">
+        <img src="img/leaf1.jpg" alt="Leaf" onclick="openLightbox(this)">
+        <img src="img/leaf2.jpeg" alt="Leaf" onclick="openLightbox(this)">
+        <img src="img/leaf3.jpg" alt="Leaf" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item snow">
+        <img src="img/IMG_4191.JPG" alt="Snow" onclick="openLightbox(this)">
+        <img src="img/HD-wallpaper-anime-winter-sky-snow.jpg" alt="Snow" onclick="openLightbox(this)">
+        <img src="img/32010641-anime-snow-anime-wallpaper-iphone.jpg" alt="Snow" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item spring">
+        <img src="img/IMG_4190.JPG" alt="Spring" onclick="openLightbox(this)">
+    </div>
+    <div class="gallery-item leaf">
+        <img src="img/IMG_4189.JPG" alt="Autumn" onclick="openLightbox(this)">
+        <img src="img/autumn_themed_anime_wallpaper_by_20redfox_di9jvlc-fullview.jpg" alt="Autumn" onclick="openLightbox(this)">
+    </div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <button class="prev" onclick="changeimg(-1)">&#10094;</button>
+    <button class="next" onclick="changeimg(1)">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
